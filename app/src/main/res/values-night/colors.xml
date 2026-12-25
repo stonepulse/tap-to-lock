@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="surface">@android:color/system_surface_dark</color>
+
+    <!-- StonePulse Dark M3 Expressive neutral charcoal icon palette -->
+    <color name="ic_launcher_bg">#FF14161A</color>
+    <color name="ic_lock_start">#FF8CB4FF</color>
+    <color name="ic_lock_end">#FFB392FF</color>
+    <color name="ic_lock_fg">#FF111318</color>
+    <color name="ic_lock_shackle">#FF3A4150</color>
+</resources>

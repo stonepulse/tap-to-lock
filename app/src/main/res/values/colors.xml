@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="surface">@android:color/system_surface_light</color>
+
+    <!-- StonePulse Light M3 Expressive high-contrast icon palette -->
+    <color name="ic_launcher_bg">#FFFFFFFF</color>
+    <color name="ic_lock_start">#FF3B63F6</color>
+    <color name="ic_lock_end">#FF6338E8</color>
+    <color name="ic_lock_fg">#FFFFFFFF</color>
+    <color name="ic_lock_shackle">#FFC9D5FF</color>
+</resources>

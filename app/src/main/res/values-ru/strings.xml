@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tap to Lock</string>
+    <string name="app_subtitle" formatted="false">Прозрачный виджет 1×1 • 0% фона</string>
+    <string name="widget_name">Tap to Lock (1×1)</string>
+    <string name="widget_description">Полностью прозрачный виджет для мгновенной блокировки экрана с сохранением биометрии</string>
+    <string name="widget_content_desc">Заблокировать экран</string>
+    <string name="widget_preview_label">Lock</string>
+
+    <string name="a11y_service_label">Tap to Lock (JIT)</string>
+    <string name="a11y_service_description">Включается автоматически на ~100 мс только в момент блокировки экрана и сразу отключается. Не читает экран и не работает в фоне.</string>
+
+    <string name="badge_ready">Готово</string>
+    <string name="badge_setup">Нужен ADB</string>
+
+    <string name="status_section_title">Статус системы</string>
+    <string name="status_granted">WRITE_SECURE_SETTINGS выдано</string>
+    <string name="status_missing">Требуется одноразовая выдача через ADB</string>
+    <string name="status_service_idle" formatted="false">Сервис в простое • 0% нагрузки</string>
+    <string name="status_service_listed">Сервис в списке • Нажмите для сброса</string>
+    <string name="adb_hint">Выполните один раз с ПК или через aShell — переживает перезагрузки и OTA:</string>
+    <string name="btn_copy_adb">Скопировать ADB-команду</string>
+    <string name="adb_copied">Команда скопирована в буфер обмена</string>
+
+    <string name="settings_section_title">Параметры виджета</string>
+    <string name="setting_mode_title">Режим нажатия</string>
+    <string name="mode_double_tap">Двойной тап</string>
+    <string name="mode_single_tap">Одинарный</string>
+    <string name="setting_mode_double_desc">Защищает от случайных блокировок при свайпах по рабочему столу.</string>
+    <string name="setting_mode_single_desc">Мгновенно блокирует экран с одного касания.</string>
+
+    <string name="setting_haptic_title">Нативный виброотклик</string>
+    <string name="setting_haptic_desc">Аппаратные примитивы Pixel с учётом системной интенсивности.</string>
+    <string name="haptic_chip_click">Клик</string>
+    <string name="haptic_chip_unlock">Открытие</string>
+    <string name="haptic_chip_latch">Замок</string>
+    <string name="haptic_desc_click">Лёгкий одиночный «тук» (~60 мс, системный token 12).</string>
+    <string name="haptic_desc_unlock">Точный отклик разблокировки Pixel: тик → 52 мс → щёлк (token 9).</string>
+    <string name="haptic_desc_latch">Зеркальный замок: щёлк → 38 мс → тик (успевает до погасания экрана).</string>
+
+    <string name="setting_outline_title">Показать контур виджета</string>
+    <string name="setting_outline_desc">Временно подсветить границы для удобного размещения и изменения размера.</string>
+
+    <string name="actions_section_title">Действия</string>
+    <string name="btn_add_widget">Добавить виджет 1×1 на экран</string>
+    <string name="btn_test_lock">Проверить блокировку</string>
+    <string name="toast_pin_unsupported">Добавьте виджет вручную через долгое нажатие на пустое место рабочего стола</string>
+    <string name="toast_missing_permission">Сначала выдайте WRITE_SECURE_SETTINGS через ADB</string>
+    <string name="privacy_footer" formatted="false">0% фона • Без интернета • Биометрия сохраняется</string>
+
+    <string name="error_secure_settings_write">Ошибка записи Settings.Secure: %1$s</string>
+    <string name="error_lock_action_failed">GLOBAL_ACTION_LOCK_SCREEN вернул false</string>
+    <string name="error_watchdog_timeout">Сервис не подключился за 1.5 с (возможен блок Restricted Settings или AAPM). Запись откачена.</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Optional placement outline shown only while "Show widget outline" toggle is ON -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_outline_preview"
+    android:contentDescription="@string/widget_content_desc">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="@string/widget_preview_label"
+        android:textColor="#E6FFFFFF"
+        android:textSize="11sp"
+        android:textStyle="bold" />
+
+</FrameLayout>

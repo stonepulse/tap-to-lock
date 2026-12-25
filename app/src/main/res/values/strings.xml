@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tap to Lock</string>
+    <string name="app_subtitle" formatted="false">Transparent 1×1 widget • 0% background</string>
+    <string name="widget_name">Tap to Lock (1×1)</string>
+    <string name="widget_description">Fully transparent widget for instant screen locking with biometrics preserved</string>
+    <string name="widget_content_desc">Lock screen</string>
+    <string name="widget_preview_label">Lock</string>
+
+    <string name="a11y_service_label">Tap to Lock (JIT)</string>
+    <string name="a11y_service_description">Turns on automatically for ~100 ms only while locking the screen and immediately disables itself. Does not read screen content or run in the background.</string>
+
+    <string name="badge_ready">Ready</string>
+    <string name="badge_setup">ADB setup</string>
+
+    <string name="status_section_title">System status</string>
+    <string name="status_granted">WRITE_SECURE_SETTINGS granted</string>
+    <string name="status_missing">One-time ADB permission required</string>
+    <string name="status_service_idle" formatted="false">Service idle • 0% overhead</string>
+    <string name="status_service_listed">Service active in list • Tap to reset</string>
+    <string name="adb_hint">Run once via computer ADB or aShell — survives reboots and Pixel OTA updates:</string>
+    <string name="btn_copy_adb">Copy ADB command</string>
+    <string name="adb_copied">Command copied to clipboard</string>
+
+    <string name="settings_section_title">Widget settings</string>
+    <string name="setting_mode_title">Activation mode</string>
+    <string name="mode_double_tap">Double tap</string>
+    <string name="mode_single_tap">Single tap</string>
+    <string name="setting_mode_double_desc">Prevents accidental locks while swiping on the Home screen.</string>
+    <string name="setting_mode_single_desc">Locks the screen immediately on a single tap.</string>
+
+    <string name="setting_haptic_title">Native Pixel haptics</string>
+    <string name="setting_haptic_desc">Hardware LRA primitives scaled to your system touch intensity.</string>
+    <string name="haptic_chip_click">Click</string>
+    <string name="haptic_chip_unlock">Unlock</string>
+    <string name="haptic_chip_latch">Latch</string>
+    <string name="haptic_desc_click">Minimal single click (~60 ms, system token 12).</string>
+    <string name="haptic_desc_unlock">Exact Pixel unlock feel: tick → 52 ms → click (token 9).</string>
+    <string name="haptic_desc_latch">Mirror lock latch: click → 38 ms → tick (finishes before screen off).</string>
+
+    <string name="setting_outline_title">Show widget outline</string>
+    <string name="setting_outline_desc">Temporarily reveal widget bounds while placing or resizing on the Home screen.</string>
+
+    <string name="actions_section_title">Actions</string>
+    <string name="btn_add_widget">Add 1×1 widget to Home</string>
+    <string name="btn_test_lock">Test screen lock</string>
+    <string name="toast_pin_unsupported">Add the widget manually by long-pressing an empty space on your Home screen</string>
+    <string name="toast_missing_permission">Grant WRITE_SECURE_SETTINGS via ADB first</string>
+    <string name="privacy_footer" formatted="false">0% background • No internet • Biometrics intact</string>
+
+    <string name="error_secure_settings_write">Failed to write Settings.Secure: %1$s</string>
+    <string name="error_lock_action_failed">GLOBAL_ACTION_LOCK_SCREEN returned false</string>
+    <string name="error_watchdog_timeout">Service did not connect within 1.5 s (Restricted Settings or AAPM may be blocking it). Entry rolled back.</string>
+</resources>
